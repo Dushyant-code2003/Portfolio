@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540">
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1">
+      <stop stop-color="#07131f"/>
+      <stop offset="1" stop-color="#16211a"/>
+    </linearGradient>
+  </defs>
+  <rect width="960" height="540" fill="url(#bg)"/>
+  <g stroke="#5eead4" stroke-width="3" opacity=".65">
+    <path d="M170 370 C310 220 460 430 610 205 S820 170 825 340" fill="none"/>
+    <path d="M190 180h580M190 260h580M190 340h580" opacity=".28"/>
+    <path d="M280 120v300M430 120v300M580 120v300M730 120v300" opacity=".28"/>
+  </g>
+  <circle cx="170" cy="370" r="18" fill="#5eead4"/>
+  <circle cx="610" cy="205" r="18" fill="#5eead4"/>
+  <circle cx="825" cy="340" r="18" fill="#5eead4"/>
+  <rect x="95" y="78" width="770" height="382" rx="26" fill="#091a22" fill-opacity=".68" stroke="#5eead4" stroke-opacity=".35"/>
+  <text x="135" y="150" fill="#ffffff" font-family="Arial, sans-serif" font-size="36" font-weight="700">AI Club Event Scheduler</text>
+  <text x="135" y="196" fill="#a7f3d0" font-family="Arial, sans-serif" font-size="21">A* search for conflict-free college activity planning</text>
+  <text x="135" y="420" fill="#5eead4" font-family="Arial, sans-serif" font-size="20">100% conflict detection - 99% faster than manual scheduling</text>
+</svg>

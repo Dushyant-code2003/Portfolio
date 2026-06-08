@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540">
+  <rect width="960" height="540" fill="#0b1016"/>
+  <circle cx="250" cy="270" r="135" fill="none" stroke="#5eead4" stroke-width="26"/>
+  <circle cx="250" cy="270" r="48" fill="#5eead4" opacity=".85"/>
+  <path d="M365 230l260-110v300L365 310z" fill="#173b3a" stroke="#5eead4" stroke-opacity=".5"/>
+  <rect x="620" y="104" width="185" height="332" rx="18" fill="#111b26" stroke="#3dd6c6" stroke-opacity=".5"/>
+  <rect x="650" y="150" width="125" height="24" rx="8" fill="#5eead4"/>
+  <rect x="650" y="204" width="95" height="18" rx="7" fill="#587b83"/>
+  <rect x="650" y="244" width="115" height="18" rx="7" fill="#587b83"/>
+  <rect x="650" y="284" width="75" height="18" rx="7" fill="#587b83"/>
+  <text x="100" y="470" fill="#ffffff" font-family="Arial, sans-serif" font-size="34" font-weight="700">Movie Trailer & Recommendation Website</text>
+  <text x="105" y="505" fill="#a7f3d0" font-family="Arial, sans-serif" font-size="18">HTML - CSS - JavaScript - Genre matching</text>
+</svg>

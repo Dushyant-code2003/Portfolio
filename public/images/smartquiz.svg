@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540">
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1">
+      <stop stop-color="#07151f"/>
+      <stop offset="1" stop-color="#0f3b38"/>
+    </linearGradient>
+    <linearGradient id="card" x1="0" x2="1">
+      <stop stop-color="#102232"/>
+      <stop offset="1" stop-color="#0b1b27"/>
+    </linearGradient>
+  </defs>
+  <rect width="960" height="540" fill="url(#bg)"/>
+  <circle cx="770" cy="110" r="170" fill="#22d3ee" opacity=".14"/>
+  <circle cx="170" cy="450" r="210" fill="#14b8a6" opacity=".12"/>
+  <rect x="120" y="90" width="720" height="360" rx="24" fill="url(#card)" stroke="#5eead4" stroke-opacity=".45"/>
+  <text x="160" y="160" fill="#5eead4" font-family="Arial, sans-serif" font-size="34" font-weight="700">SMARTQUIZ</text>
+  <text x="160" y="205" fill="#d8fff9" font-family="Arial, sans-serif" font-size="20">Offline quiz management for instructors and students</text>
+  <rect x="160" y="250" width="430" height="34" rx="10" fill="#163345"/>
+  <rect x="160" y="306" width="520" height="34" rx="10" fill="#163345"/>
+  <rect x="160" y="362" width="360" height="34" rx="10" fill="#163345"/>
+  <circle cx="725" cy="310" r="72" fill="none" stroke="#5eead4" stroke-width="18"/>
+  <path d="M690 308l24 25 50-60" fill="none" stroke="#ffffff" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="160" y="430" fill="#a7f3d0" font-family="Arial, sans-serif" font-size="18">JavaFX - Maven - MySQL - CSS</text>
+</svg>
